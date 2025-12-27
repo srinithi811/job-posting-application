@@ -5,23 +5,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
-
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.http.HttpStatus;
-import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.PutMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-
-import com.examly.springapp.model.InterviewFeedback;
-import com.examly.springapp.model.JobApplication;
-import com.examly.springapp.model.User;
-import com.examly.springapp.repository.InterviewFeedbackRepository;
-import com.examly.springapp.repository.JobApplicationRepository;
-import com.examly.springapp.repository.UserRepository;
 
 @Service
 public class InterviewFeedbackService {

@@ -12,6 +12,7 @@ public class Department {
     private String contactPhone;
     public Department() {
     }
+
     public int getDepartmentId() {
         return departmentId;
     }
@@ -37,5 +38,4 @@ public class Department {
         this.contactPhone = contactPhone;
     }
     
-   
 }
